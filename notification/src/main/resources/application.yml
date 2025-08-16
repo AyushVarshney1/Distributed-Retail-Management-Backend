@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: notification-service
+  config:
+    import: optional:configserver:http://localhost:8888
+
+  mail:
+    host: localhost
+    port: 1025
+    username: ""   # MailDev doesn’t require auth by default
+    password: ""
+    properties:
+      mail:
+        smtp:
+          auth: false
+          starttls:
+            enable: false
